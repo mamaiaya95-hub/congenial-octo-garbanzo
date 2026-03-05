@@ -1,0 +1,57 @@
+PROGRAM OT_Management_System
+
+BEGIN
+
+DISPLAY "Hospital Operation Theatre Management System"
+
+INPUT Hospital_Name
+INPUT Patient_Name
+INPUT Patient_Age
+INPUT Patient_Gender
+INPUT Surgery_Type
+INPUT Surgeon_Name
+INPUT Number_of_Doctors
+INPUT Number_of_Scrub_Nurses
+INPUT Number_of_Circulating_Nurses
+INPUT Number_of_Anesthesiologists
+INPUT OT_Technician
+INPUT Surgery_Date
+INPUT Start_Time
+INPUT End_Time
+
+// Planning
+DISPLAY "Planning OT Schedule..."
+DISPLAY "Surgery scheduled successfully"
+
+// Staffing and Team Coordination
+DISPLAY "Assigning OT Team"
+DISPLAY "Surgeon:", Surgeon_Name
+DISPLAY "Doctors:", Number_of_Doctors
+DISPLAY "Scrub Nurses:", Number_of_Scrub_Nurses
+DISPLAY "Circulating Nurses:", Number_of_Circulating_Nurses
+DISPLAY "Anesthesiologists:", Number_of_Anesthesiologists
+DISPLAY "OT Technician:", OT_Technician
+
+// Equipment and Instrument Management
+DISPLAY "Checking surgical instruments"
+DISPLAY "Sterilizing instruments"
+DISPLAY "Preparing operation theatre equipment"
+
+// Infection Control
+DISPLAY "Ensuring sterile environment"
+DISPLAY "Hand scrubbing completed"
+DISPLAY "Sterile gowns and gloves prepared"
+
+// Scheduling and Time Management
+DISPLAY "Operation Theatre:", "OT Room Assigned"
+DISPLAY "Surgery Time:", Start_Time, "to", End_Time
+
+// Documentation
+DISPLAY "Recording patient and surgery details"
+DISPLAY "Patient:", Patient_Name
+DISPLAY "Surgery:", Surgery_Type
+DISPLAY "Date:", Surgery_Date
+
+DISPLAY "Operation Theatre Management Completed Successfully"
+
+END
